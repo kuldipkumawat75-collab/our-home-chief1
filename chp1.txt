@@ -1,2 +1,3 @@
 hello git 
-hi my namme is kuldip ii am a software developer 
+hi my namme is kuldip ii am a software developer.
+CURRENTLY PURSUVING BSCIT
